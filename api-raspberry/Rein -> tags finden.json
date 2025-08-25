@@ -1,0 +1,64 @@
+Rein -> tags finden
+
+"hoerspiel": [{
+        "id": "123456789",
+        "originaltitel": "ORIGINALTITEL",
+        "bild": "URL",
+        "originalArtist": "ORIGINALARTIST",
+        "originalVerlag": "ORIGINALVERLAG",
+        "folgenNr.": INT,
+        "tracks": [
+          {
+            "trackNummer": INT,
+            "trackName": "TITEL",
+            "trackDauer": int,
+            "kapitel": bool,
+          }
+        ]
+      }],
+
+      "serien": [{
+        "id": "ABCD",
+        "serienTitel": "TITEL",
+        "untertitel": "UNTERTITEL",
+        "alterVon": INT,
+        "sprache": "ISO639 Languagecode",
+        "beschreibung": "BESCHREIBUNG",
+        "hoerspiele": [
+         {
+            "bereinigterTitel": "TITEL",
+            "originaltitel": "ORIGINALTITEL",
+            "bild": "URL",
+            "originalArtist": "ORIGINALARTIST",
+            "originalVerlag": "ORIGINALVERLAG",
+            "folgenNr.": INT,
+            "tags": [
+              {"String"}
+            ],
+            "tracks": [
+              {
+                "trackNummer": INT,
+                "trackName": "TITEL",
+                "trackDauer": int,
+                "kapitel": bool,
+              }
+            ]
+          }
+        ]
+      }]
+    }
+  }
+
+
+  Raus:
+
+  {
+    "hoerspiel": [{
+      "id": "123456789",
+      "tags": [
+        {"String"}
+      ],
+    }],
+
+  }
+}

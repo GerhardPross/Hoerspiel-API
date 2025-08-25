@@ -1,0 +1,104 @@
+curl -X POST http://localhost:3000/serien/neuesHoerspiel \
+-H "Content-Type: application/json" \
+-d '{
+  "hoerspiel": {
+    "id": "123456789",
+    "originaltitel": "Klangreise Folge 31 - Benjamin Blümchen als Feuerwehrmann",
+    "bild": "URL",
+    "originalArtist": "Benjamin Blümchen",
+    "originalVerlag": "KIDDINX Studio GmbH, Berlin",
+    "folgenNr": 10000,
+    "tracks": [
+      { "trackNummer": 1, "trackName": "Benjamin Blümchen Lied", "trackDauer": 49 },
+      { "trackNummer": 4, "trackName": "Kapitel 1 - Der Helm", "trackDauer": 272 },
+      { "trackNummer": 5, "trackName": "Kapitel 1 - Der Helm", "trackDauer": 363 },
+      { "trackNummer": 6, "trackName": "Kapitel 1 - Der Helm", "trackDauer": 125 },
+      { "trackNummer": 17, "trackName": "Kapitel 2 - Das Auto", "trackDauer": 122 },
+      { "trackNummer": 18, "trackName": "Kapitel 2 - Das Auto", "trackDauer": 83  },
+      { "trackNummer": 19, "trackName": "Kapitel 2 - Das Auto", "trackDauer": 646 }
+    ]
+  },
+
+  "serien": [
+    {
+      "id": "ABCD",
+      "serienTitel": "Benjamin Blümchen",
+      "untertitel": "",
+      "alterVon": 4,
+      "sprache": "de",
+      "beschreibung": "",
+      "hoerspiele": [
+        {
+          "bereinigterTitel": "als Pilot",
+          "originaltitel": "Folge 30: als Pilot",
+          "bild": "URL",
+          "originalArtist": "Benjamin Blümchen",
+          "originalVerlag": "KIDDINX Studio GmbH, Berlin",
+          "folgenNr": 30,
+          "tags": ["Berufe", "Wilde Tiere"],
+          "tracks": [
+            { "trackNummer": 1, "trackName": "Benjamin Blümchen Lied", "trackDauer": 49 },
+            { "trackNummer": 2, "trackName": "Kapitel 1 - Das Flugzeug", "trackDauer": 323, "kapitel": true, "kapitelName": "Kapitel 1 - Das Flugzeug" },
+            { "trackNummer": 3, "trackName": "Kapitel 1 - Das Flugzeug", "trackDauer": 111 },
+            { "trackNummer": 4, "trackName": "Kapitel 1 - Das Flugzeug", "trackDauer": 383 },
+            { "trackNummer": 5, "trackName": "Kapitel 2 - Der Notausgang", "trackDauer": 233, "kapitel": true, "kapitelName": "Kapitel 2 - Der Notausgang" },
+            { "trackNummer": 6, "trackName": "Kapitel 2 - Der Notausgang", "trackDauer": 171 },
+            { "trackNummer": 7, "trackName": "Kapitel 2 - Der Notausgang", "trackDauer": 646 }
+          ]
+        }
+      ]
+    },
+{
+      "id": "ABCD",
+      "serienTitel": "Bibi und Tina",
+      "untertitel": "Klangreise",
+      "alterVon": 4,
+      "sprache": "de",
+      "beschreibung": "",
+      "hoerspiele": [
+        {
+          "bereinigterTitel": "als Pilot",
+          "originaltitel": "Folge 12: als Pilot",
+          "bild": "URL",
+          "originalArtist": "Bibi und Tina",
+          "originalVerlag": "KIDDINX Studio GmbH, Berlin",
+          "folgenNr": 30,
+          "tags": ["Berufe", "Wilde Tiere"],
+          "tracks": [
+            { "trackNummer": 1, "trackName": "Bibi und Tina Lied", "trackDauer": 49 },
+            { "trackNummer": 2, "trackName": "Kapitel 1 - Das Flugzeug", "trackDauer": 323, "kapitel": true, "kapitelName": "Kapitel 1 - Das Flugzeug" },
+            { "trackNummer": 3, "trackName": "Kapitel 1 - Das Flugzeug", "trackDauer": 111 },
+            { "trackNummer": 4, "trackName": "Kapitel 1 - Das Flugzeug", "trackDauer": 383 },
+            { "trackNummer": 5, "trackName": "Kapitel 2 - Der Notausgang", "trackDauer": 233, "kapitel": true, "kapitelName": "Kapitel 2 - Der Notausgang" },
+            { "trackNummer": 6, "trackName": "Kapitel 2 - Der Notausgang", "trackDauer": 171 },
+            { "trackNummer": 7, "trackName": "Kapitel 2 - Der Notausgang", "trackDauer": 646 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ABCD",
+      "serienTitel": "Benjamin Blümchen",
+      "untertitel": "Klangreise",
+      "alterVon": 18,
+      "sprache": "de",
+      "beschreibung": "",
+      "hoerspiele": [
+        {
+          "bereinigterTitel": "Abendrunde im Zoo",
+          "originaltitel": "Klangreise Abendrunde im Zoo (ASMR)",
+          "bild": "URL",
+          "originalArtist": "Benjamin Blümchen",
+          "originalVerlag": "KIDDINX Studio GmbH, Berlin",
+          "folgenNr": 1001,
+          "tags": ["Berufe", "Wilde Tiere"],
+          "tracks": [
+            { "trackNummer": 1, "trackName": "Benjamin Blümchen Lied", "trackDauer": 49 },
+            { "trackNummer": 2, "trackName": "Kapitel 1 - Das Schilf", "trackDauer": 323, "kapitel": true, "kapitelName": "Kapitel 1 - Das Schilf" },
+            { "trackNummer": 3, "trackName": "Kapitel 1 - Das Schilf", "trackDauer": 111 }
+          ]
+        }
+      ]
+    }
+  ]
+}'

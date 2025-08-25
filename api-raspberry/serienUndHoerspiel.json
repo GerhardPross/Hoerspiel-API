@@ -1,0 +1,29 @@
+{
+    "serien": {
+      "serienTitel": "Benjamin Blümschen",
+      "untertitel": "Mini Serie",
+      "alterVon": 6,
+      "alterBis": 12,
+      "sprache": "deutsch",
+      "beschreibung": "",
+      "hoerspiele": [{"hoerspielTitel": "Benjamin in Italien",
+                    "originaltitel": "Benjamin Blümchen , Folge 155, in Italien",
+                    "bild": "http://google.de",
+                    "originalArtist": "jemand",
+                    "originalVerlag": "Deiner oder meiner",
+                    "folgenNr.": "155"},
+                    {"hoerspielTitel": "Benjamin in Spanien",
+                    "originaltitel": "Benjamin Blümchen , Folge 165, in Spanien",
+                    "bild": "http://google.de",
+                    "originalArtist": "niemand",
+                    "originalVerlag": "Deiner oder meiner",
+                    "folgenNr.": "165"}],
+      "verwandteSerien": [{"serienTitel": "Benjamin Blümchen", 
+                    "unterTitel": "",
+                    "id": "H642"},
+                    {"serienTitel": "Benjamin Blümchen", 
+                    "unterTitel": "Finds Raus!",
+                    "id": "H365"}]
+    }
+  }
+  
